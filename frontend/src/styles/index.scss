@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.assignments-container,
+.assignment-detail {
+  padding: 16px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.assignment-card {
+  background-color: #ffffff;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s;
+}
+
+.assignment-card:hover {
+  transform: translateY(-2px);
+}
+
+button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 8px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.monaco-editor {
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px;
+}
+
+td {
+  padding: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* ===== HINT BOX ===== */
+
+.hint-box {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 6px;
+}
+
+@media (min-width: 641px) {
+  .assignments-container,
+  .assignment-detail {
+    padding: 24px;
+  }
+
+  button {
+    padding: 10px 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .assignments-container,
+  .assignment-detail {
+    padding: 32px;
+  }
+}
